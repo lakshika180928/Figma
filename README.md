@@ -34,6 +34,7 @@ Link frames to show navigation or interactions.
 Select the specific frame while generating code using Anima plugin.
 
 ## CODE:
+```
 index.html
 <!DOCTYPE html>
 <html>
@@ -361,7 +362,7 @@ style.css
   aspect-ratio: 1.47;
   object-fit: cover;
 }
-
+```
 ## OUTPUT:
 ![image](https://github.com/lakshika180928/Figma/blob/main/Screenshot%202026-12-11%20225936.png)
 ![image](https://github.com/lakshika180928/Figma/blob/main/Screenshot%202026-12-11%20225947.png)
